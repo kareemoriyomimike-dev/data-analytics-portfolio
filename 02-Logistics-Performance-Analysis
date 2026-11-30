@@ -1,0 +1,38 @@
+# Logistics Performance Analysis Dashboard
+
+## Project Overview
+This project analyzes logistics and transportation operations using Microsoft Power BI. The objective is to transform operational data into meaningful insights that support business decision-making.
+
+## Business Objectives
+- Monitor transportation and delivery performance.
+- Evaluate fleet utilization.
+- Analyze fuel consumption.
+- Track delivery delays and incidents.
+- Identify operational inefficiencies.
+
+## Tools Used
+- Microsoft Power BI
+- Power Query
+- DAX
+- Microsoft Excel
+
+## Key Areas of Analysis
+- Fleet Performance
+- Delivery Performance
+- Fuel Consumption
+- Driver Performance
+- Operational Incidents
+
+## Dashboard Preview
+
+![Logistics Dashboard](dashboard-preview.png)
+
+## Analytical Skills Demonstrated
+- Data cleaning and transformation.
+- Data modelling and relationships.
+- DAX calculations.
+- Interactive dashboard development.
+- KPI monitoring and visualization.
+
+## Business Value
+The dashboard provides a structured view of logistics operations, helping management monitor performance, identify potential inefficiencies and make informed operational decisions.
