@@ -1,3 +1,3 @@
 ## Dashboard Preview
 
-![Excel Dashboard](dashboard-preview.png)
+![screenshot ](dashboard-preview.png)
